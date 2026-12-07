@@ -58,6 +58,7 @@ python main.py
 각 모듈의 클래스를 불러와 게임을 출력하는 모듈입니다.
 
 핵심 코드 
+
 baseball = NumberBaseball()
 
 play = GmaePlay()
