@@ -2,6 +2,11 @@
 
 컴퓨터가 랜덤으로 설정한 세자리 숫자를 기회안에 맞히는 게임입니다.
 
+## 실행 방법
+```python
+!git clone https://github.com/yeonjj97-eng/26Game_class_NumberBaseball.git
+```
+
 ## 하는 방법
 
 1.먼저 난이도를 설정합니다.
