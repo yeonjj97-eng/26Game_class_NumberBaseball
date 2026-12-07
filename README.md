@@ -11,16 +11,23 @@
 ## 게임 실행
 python main.py
 # 모듈 & 클래스 & 메서드설명 
--baseball.py (게임 시작 모듈)
+# baseball.py (게임 시작 모듈)
+
 -NumberBaseball (게임 시작 전을 작성 하는 클래스)
+
 -start (게임 시작을 나타내는 인스턴스 메서드)
+
 -difficulty (난이도를 설정하는 인스턴스 메서드)
+
 -set_difficulty (난이도에 따른 숫자 범위를 설정하는 클래스 메서드)
+
 -get_number_range (숫자의 범위를 가져오는 클래스 메서드)
+
 -get_max_attempts (플레이어의 최대 기회를 가져오는 클래스 메서드)
+
 -random_number (컴퓨터의 랜덤 숫자를 뽑기 위한 인스턴스 메서드)
 
--game.py (게임 실행 모듈)
+# game.py (게임 실행 모듈)
 -GamePlay (전체적인 게임 실행을 위한 클래스)
 -get_input (플레이어의 숫자를 입력하는 인스턴스 메서드)
 -check (오류를 나타내는 인스턴스 메서드)
@@ -28,7 +35,7 @@ python main.py
 -count_strike (스트라이크의 개수를 계산하는 정적 메서드)
 -check_out (아웃을 판정하는 정적 메서드)
 
--hint.py (게임 힌트 모듈)
+# hint.py (게임 힌트 모듈)
 -Gamehint (게임 힌트를 알려주는 클래스)
 -hint (사용기회가 3회 이상일 때 힌트를 알려주는 인스턴스 메서드)
 
@@ -38,7 +45,7 @@ python main.py
 -count_attempts (시도 횟수를 출력하는 정적 메서드)
 -gameover (성공과 실패의 결과를 나타내는 인스턴스 메서드)
 
--main.py (게임 출력 모듈)
+# main.py (게임 출력 모듈)
 각 모듈의 클래스를 불러와 게임을 출력하는 모듈입니다.
 
 핵심 코드 
@@ -47,7 +54,7 @@ play = GmaePlay()
 hint = Gamehint()
 result = GameResult()
 
-각 클래스에 객체를 생성하고 메서드를 호출하고 다음 순서대로 게임을 진행 합니다.
+각 클래스에 객체를 생성한 뒤 메서드를 호출하고 다음 순서대로 게임을 진행 합니다.
 
 1.사용자가 난이도를 설정합니다.
 2.난이도 따른 랜덤 숫자 설정
