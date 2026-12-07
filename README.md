@@ -10,7 +10,7 @@
 
 ## 게임 실행
 python main.py
-#모듈 & 클래스 & 메서드설명 
+# 모듈 & 클래스 & 메서드설명 
 -baseball.py (게임 시작 모듈)
 -NumberBaseball (게임 시작 전을 작성 하는 클래스)
 -start (게임 시작을 나타내는 인스턴스 메서드)
